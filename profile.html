@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой профиль - LinguaFlow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой профиль - LinguaFlow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const user = JSON.parse(localStorage.getItem('currentUser'));
+            if (!user) {
+                window.location.href = 'login.html';
+                return;
+            }
+        });
+    </script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold brand-logo" href="index.html">
+                <i class="fas fa-comments me-2"></i>LinguaFlow
+            </a>
+            
+            <div class="navbar-nav ms-auto align-items-center flex-row">
+                <a class="nav-link mx-3 fw-medium" href="index.html">
+                    <i class="fas fa-home me-1"></i>Главная
+                </a>
+                <div class="vr mx-3 d-none d-lg-block"></div>
+                <a class="nav-link mx-3 fw-medium" href="courses.html">Курсы</a>
+                <a class="nav-link mx-3 fw-medium" href="teachers.html">Преподаватели</a>
+                <a class="nav-link mx-3 fw-medium" href="contacts.html">Контакты</a>
+                <div class="vr mx-3 d-none d-lg-block"></div>
+                <a class="nav-link mx-3 fw-medium active" href="profile.html">Профиль</a>
+                <button class="btn btn-outline-accent btn-sm ms-3" onclick="logout()">
+                    <i class="fas fa-sign-out-alt me-1"></i>Выйти
+                </button>
+            </div>
+        </div>
+    </nav>
+    <div class="container mt-5 pt-5">
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <div class="card border-0 shadow-lg rounded-4">
+                    <div class="card-body text-center p-4">
+                        <div class="avatar-placeholder bg-gradient-reverse text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                             style="width: 100px; height: 100px; font-size: 2.5rem; font-weight: bold;">
+                            <span id="userInitials">У</span>
+                        </div>
+                        <h4 id="userName" class="fw-bold mb-2">Пользователь</h4>
+                        <p id="userEmail" class="text-muted mb-3">email@example.com</p>
+                        
+                        <div class="stats-grid row text-center mt-4">
+                            <div class="col-4">
+                                <div class="h5 fw-bold text-accent mb-1" id="coursesCount">0</div>
+                                <small class="text-muted">Курсы</small>
+                            </div>
+                            <div class="col-4">
+                                <div class="h5 fw-bold text-accent mb-1" id="lessonsCount">0</div>
+                                <small class="text-muted">Уроки</small>
+                            </div>
+                            <div class="col-4">
+                                <div class="h5 fw-bold text-accent mb-1" id="progressAvg">0%</div>
+                                <small class="text-muted">Прогресс</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card border-0 shadow-sm rounded-4 mt-4">
+                    <div class="card-body">
+                        <h6 class="fw-bold mb-3">Быстрые действия</h6>
+                        <div class="d-grid gap-2">
+                            <a href="courses.html" class="btn btn-outline-accent btn-sm text-start">
+                                <i class="fas fa-search me-2"></i>Найти курсы
+                            </a>
+                            <a href="teachers.html" class="btn btn-outline-accent btn-sm text-start">
+                                <i class="fas fa-users me-2"></i>Выбрать репетитора
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-lg rounded-4 mb-4">
+                    <div class="card-header bg-transparent border-0 py-4">
+                        <h4 class="fw-bold mb-0 gradient-text">
+                            <i class="fas fa-book-open me-2"></i>Мои курсы
+                        </h4>
+                    </div>
+                    <div class="card-body p-4">
+                        <div id="enrolledCourses">
+                            <div class="text-center py-5">
+                                <i class="fas fa-book fa-3x text-muted mb-3"></i>
+                                <h5 class="text-muted">Вы еще не записались ни на один курс</h5>
+                                <p class="text-muted mb-4">Найдите подходящий курс и начните обучение</p>
+                                <a href="courses.html" class="btn btn-gradient">
+                                    <i class="fas fa-search me-2"></i>Найти курсы
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-lg rounded-4">
+                    <div class="card-header bg-transparent border-0 py-4">
+                        <h4 class="fw-bold mb-0 gradient-text">
+                            <i class="fas fa-chart-line me-2"></i>Мой прогресс
+                        </h4>
+                    </div>
+                    <div class="card-body p-4">
+                        <div id="progressStats">
+                            <div class="row text-center">
+                                <div class="col-md-4 mb-3">
+                                    <div class="p-3 bg-accent-light rounded-3">
+                                        <div class="h3 fw-bold text-accent mb-1" id="totalLessons">0</div>
+                                        <small class="text-muted">Всего уроков</small>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <div class="p-3 bg-accent-light rounded-3">
+                                        <div class="h3 fw-bold text-accent mb-1" id="completedLessons">0</div>
+                                        <small class="text-muted">Завершено</small>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <div class="p-3 bg-accent-light rounded-3">
+                                        <div class="h3 fw-bold text-accent mb-1" id="successRate">0%</div>
+                                        <small class="text-muted">Успеваемость</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3 brand-logo">
+                        <i class="fas fa-comments me-2"></i>LinguaFlow
+                    </h5>
+                    <p class="text-light mb-4">Онлайн-платформа для живого общения с носителями языков. Начните говорить с первого урока.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3 fs-5"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="text-white me-3 fs-5"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="text-white fs-5"><i class="fab fa-vk"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6 mb-4">
+                    <h6 class="fw-bold mb-3">Обучение</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#courses" class="text-light text-decoration-none">Курсы</a></li>
+                        <li class="mb-2"><a href="#languages" class="text-light text-decoration-none">Языки</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-6 mb-4">
+                    <h6 class="fw-bold mb-3">Поддержка</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-light text-decoration-none">Помощь</a></li>
+                        <li class="mb-2"><a href="#" class="text-light text-decoration-none">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-6 mb-4">
+                    <h6 class="fw-bold mb-3">Правовая информация</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-light text-decoration-none">Условия</a></li>
+                        <li class="mb-2"><a href="#" class="text-light text-decoration-none">Конфиденциальность</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top pt-4 text-center">
+                <p class="mb-0 text-light">&copy; 2025 LinguaFlow. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/profile.js"></script>
+</body>

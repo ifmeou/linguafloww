@@ -1,0 +1,706 @@
+:root {
+    --accent-color: #7c3aed;
+    --accent-dark: #6d28d9;
+    --accent-light: #8b5cf6;
+    --accent-extra-light: #f3f0ff;
+    --success-color: #10b981;
+    --warning-color: #f59e0b;
+    --danger-color: #ef4444;
+    --dark-color: #1f2937;
+    --light-color: #f8fafc;
+    --border-color: #e5e7eb;
+}
+
+
+.brand-logo {
+    color: var(--accent-color) !important;
+}
+
+
+.gradient-text {
+    background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-light) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.btn-gradient {
+    background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-light) 100%);
+    color: white;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-gradient:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.3);
+    color: white;
+}
+
+.bg-gradient-reverse {
+    background: linear-gradient(135deg, var(--accent-dark) 0%, var(--accent-color) 100%);
+}
+
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.6;
+    color: var(--dark-color);
+}
+
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    backdrop-filter: blur(10px);
+}
+
+.nav-link {
+    color: #374151 !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--accent-color) !important;
+}
+
+
+.hero-section {
+    padding: 8rem 0 4rem;
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+.floating-card {
+    transition: transform 0.3s ease;
+}
+
+.floating-card:hover {
+    transform: translateY(-5px);
+}
+
+.course-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 12px 12px 0 0;
+}
+
+.course-card .course-image {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+    border-radius: 12px 12px 0 0;
+}
+
+/* Для режима списка */
+.course-card .row .course-image {
+    border-radius: 12px 0 0 12px;
+    height: 100%;
+}
+
+@media (max-width: 768px) {
+    .course-card .row .course-image {
+        border-radius: 12px 12px 0 0;
+        height: 200px;
+    }
+}
+
+/* Карточки */
+.teacher-card {
+    transition: all 0.3s ease;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.teacher-photo {
+    height: 250px;
+    object-fit: cover;
+}
+
+.hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* CSS для плавной загрузки */
+.teacher-photo {
+    height: 200px;
+    object-fit: cover;
+    background: #f0f0f0; /* Цвет фона пока грузится */
+    transition: opacity 0.3s ease;
+}
+
+.teacher-photo[data-loaded="false"] {
+    opacity: 0;
+}
+
+.teacher-photo[data-loaded="true"] {
+    opacity: 1;
+}
+
+/* Иконки и бейджи */
+.step-icon {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-badge {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Цвета текста */
+.text-accent {
+    color: var(--accent-color) !important;
+}
+
+.bg-accent {
+    background-color: var(--accent-color) !important;
+}
+
+.bg-accent-light {
+    background-color: var(--accent-extra-light) !important;
+}
+
+.bg-light-subtle {
+    background-color: #f8fafc !important;
+}
+
+/* Кнопки */
+.btn-accent {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+}
+
+.btn-accent:hover {
+    background-color: var(--accent-dark);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-outline-accent:hover {
+    background: var(--accent-color);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Утилиты */
+.rounded-4 {
+    border-radius: 20px !important;
+}
+
+.shadow-lg {
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important;
+}
+
+/* Анимации */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 6rem 0 2rem;
+        text-align: center;
+    }
+    
+    .display-4 {
+        font-size: 2.25rem;
+    }
+    
+    .trust-badges {
+        justify-content: center;
+    }
+    
+    .floating-card {
+        margin-top: 2rem;
+    }
+}
+
+/* Социальные иконки */
+.social-links a {
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: translateY(-2px);
+    color: var(--accent-light) !important;
+}
+
+/* Рейтинги */
+.rating {
+    font-size: 0.9rem;
+}
+
+/* Прогресс бар */
+.progress {
+    border-radius: 10px;
+}
+
+.progress-bar {
+    border-radius: 10px;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Показ языков */
+.language-showcase {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Адаптивность для языковых бейджей */
+@media (max-width: 768px) {
+    .language-badges .badge {
+        font-size: 0.8rem !important;
+        padding: 0.5rem 1rem !important;
+    }
+    
+    .floating-stats {
+        transform: scale(0.8);
+    }
+}
+
+/* ==================== СЛАЙДЕР ==================== */
+
+.hero-slider {
+    max-width: 500px;
+    margin: 0 auto;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.slider-container {
+    position: relative;
+    height: 400px;
+    overflow: hidden;
+}
+
+.slides-wrapper {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+    pointer-events: none;
+}
+
+.slide.active {
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 1;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Индикаторы слайдера */
+.slider-indicators {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 10;
+}
+
+.indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    background: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+
+.indicator.active {
+    background: white;
+    border-color: white;
+    transform: scale(1.2);
+}
+
+.indicator:hover {
+    background: rgba(255, 255, 255, 0.8);
+    border-color: rgba(255, 255, 255, 0.8);
+}
+
+/* Адаптивность слайдера */
+@media (max-width: 768px) {
+    .hero-slider {
+        max-width: 100%;
+        margin: 0 15px;
+    }
+    
+    .slider-container {
+        height: 300px;
+    }
+    
+    .slider-indicators {
+        bottom: 15px;
+    }
+    
+    .slider-nav {
+        padding: 0 10px;
+    }
+    
+    .slider-nav button {
+        width: 35px;
+        height: 35px;
+    }
+}
+
+/* Загрузочное состояние */
+.slider-loading {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Анимация появления */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.slide.active {
+    animation: slideIn 0.8s ease-out;
+}
+
+
+#heroCarousel {
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+#heroCarousel .carousel-inner {
+    height: 400px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#heroCarousel .carousel-item {
+    height: 100%;
+}
+
+#heroCarousel .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Кастомные индикаторы */
+#heroCarousel .carousel-indicators {
+    margin-bottom: 1rem;
+    gap: 8px;
+}
+
+#heroCarousel .carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    background: transparent;
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+#heroCarousel .carousel-indicators button.active {
+    background: white;
+    border-color: white;
+    transform: scale(1.2);
+}
+
+/* Кастомные стрелки */
+#heroCarousel .carousel-control-prev,
+#heroCarousel .carousel-control-next {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0 15px;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+#heroCarousel .carousel-control-prev:hover,
+#heroCarousel .carousel-control-next:hover {
+    background: rgba(255, 255, 255, 0.3);
+    border-color: rgba(255, 255, 255, 0.8);
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* Адаптивность карусели */
+@media (max-width: 768px) {
+    #heroCarousel {
+        max-width: 100%;
+        margin: 0 15px;
+    }
+    
+    #heroCarousel .carousel-inner {
+        height: 300px;
+    }
+    
+    #heroCarousel .carousel-indicators {
+        margin-bottom: 0.5rem;
+    }
+    
+    #heroCarousel .carousel-control-prev,
+    #heroCarousel .carousel-control-next {
+        width: 35px;
+        height: 35px;
+        margin: 0 10px;
+    }
+}
+
+/* ==================== ПАГИНАЦИЯ ==================== */
+
+.pagination {
+    gap: 8px;
+}
+
+.page-link {
+    border: 2px solid var(--border-color);
+    border-radius: 12px !important;
+    padding: 0.75rem 1.25rem;
+    color: var(--dark-color);
+    font-weight: 500;
+    transition: all 0.3s ease;
+    background: white;
+}
+
+.page-link:hover {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+    background: var(--accent-extra-light);
+    transform: translateY(-2px);
+}
+
+.page-item.active .page-link {
+    background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-light) 100%);
+    border-color: var(--accent-color);
+    color: white;
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3);
+}
+
+.page-item.disabled .page-link {
+    background: #f8f9fa;
+    border-color: var(--border-color);
+    color: #6c757d;
+    transform: none;
+}
+
+/* Иконки в пагинации */
+.page-link i {
+    font-size: 0.9rem;
+}
+
+/* Адаптивность пагинации */
+@media (max-width: 768px) {
+    .pagination {
+        gap: 4px;
+    }
+    
+    .page-link {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.875rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .pagination {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .page-link {
+        padding: 0.4rem 0.6rem;
+        font-size: 0.8rem;
+    }
+}
+
+.language-flag {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.language-card:hover .language-flag {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.language-flag img {
+    transition: transform 0.3s ease;
+}
+
+.language-card:hover .language-flag img {
+    transform: scale(1.1);
+}
+
+/* Анимация появления флагов */
+@keyframes flagAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.8) rotate(-5deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+.language-flag {
+    animation: flagAppear 0.6s ease-out;
+}
+
+/* Адаптивность флагов */
+@media (max-width: 768px) {
+    .language-flag {
+        width: 70px !important;
+        height: 52px !important;
+    }
+}
+
+.language-badge-flag {
+    width: 24px;
+    height: 18px;
+    border-radius: 3px;
+    display: inline-block;
+    margin-right: 8px;
+    vertical-align: middle;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+
+.teacher-photo {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    min-height: 200px;
+    border-radius: 16px 0 0 16px;
+}
+
+.teacher-country-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+}
+
+.teacher-card {
+    transition: all 0.3s ease;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.teacher-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.teacher-stats .col-4 {
+    border-right: 1px solid var(--border-color);
+}
+
+.teacher-stats .col-4:last-child {
+    border-right: none;
+}
+
+@media (max-width: 768px) {
+    .teacher-photo {
+        border-radius: 16px 16px 0 0;
+        height: 200px;
+    }
+    
+    .teacher-stats .col-4 {
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+        padding-bottom: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    .teacher-stats .col-4:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+    }
+}
+
+
+@keyframes teacherCardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.teacher-card {
+    animation: teacherCardAppear 0.6s ease-out;
+}

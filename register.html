@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация - LinguaFlow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-light bg-white py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold brand-logo" href="index.html">
+                <i class="fas fa-comments me-2"></i>LinguaFlow
+            </a>
+        </div>
+    </nav>
+
+    <section class="py-5" style="background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%); min-height: 80vh;">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="card shadow-lg border-0">
+                        <div class="card-body p-5">
+                            <div class="text-center mb-4">
+                                <div class="bg-accent text-white rounded-3 mx-auto mb-3 d-flex align-items-center justify-content-center" 
+                                     style="width: 70px; height: 70px;">
+                                    <i class="fas fa-user-plus fa-2x"></i>
+                                </div>
+                                <h2 class="fw-bold text-accent mb-2">Создать аккаунт</h2>
+                                <p class="text-muted">Начните говорить на иностранном языке с первого урока</p>
+                            </div>
+
+                            <form id="registerForm">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="mb-3">
+                                            <label class="form-label fw-medium">Имя</label>
+                                            <input type="text" class="form-control form-control-lg border-0 bg-accent-extra-light" 
+                                                   id="firstName" placeholder="Ваше имя" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="mb-3">
+                                            <label class="form-label fw-medium">Фамилия</label>
+                                            <input type="text" class="form-control form-control-lg border-0 bg-accent-extra-light" 
+                                                   id="lastName" placeholder="Ваша фамилия">
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label fw-medium">Email</label>
+                                    <input type="email" class="form-control form-control-lg border-0 bg-accent-extra-light" 
+                                           id="email" placeholder="your@email.com" required>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label fw-medium">Пароль</label>
+                                    <input type="password" class="form-control form-control-lg border-0 bg-accent-extra-light" 
+                                           id="password" placeholder="Не менее 6 символов" required minlength="6">
+                                </div>
+                                
+                                <div class="mb-4">
+                                    <label class="form-label fw-medium">Подтвердите пароль</label>
+                                    <input type="password" class="form-control form-control-lg border-0 bg-accent-extra-light" 
+                                           id="confirmPassword" placeholder="Повторите пароль" required>
+                                </div>
+
+                                <button type="submit" class="btn btn-gradient btn-lg w-100 mb-3 py-3">
+                                    <i class="fas fa-rocket me-2"></i>Начать бесплатно
+                                </button>
+                                
+                                <div class="text-center">
+                                    <span class="text-muted">Уже есть аккаунт? </span>
+                                    <a href="login.html" class="text-accent fw-medium text-decoration-none">Войти</a>
+                                </div>
+                            </form>
+
+                            <div id="alertContainer"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinguaFlow - Изучение языков с репетиторами онлайн</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold brand-logo" href="#">
+                <i class="fas fa-comments me-2"></i>LinguaFlow
+            </a>
+            <div class="navbar-nav ms-auto align-items-center flex-row">
+<a class="nav-link mx-3 fw-medium active" href="index.html">
+    <i class="fas fa-home me-1"></i>Главная
+</a>
+<div class="vr mx-3 d-none d-lg-block"></div>
+                <a class="nav-link mx-3 fw-medium active" href="courses.html">Курсы</a>
+                <a class="nav-link mx-3 fw-medium" href="teachers.html">Преподаватели</a>
+                <a class="nav-link mx-3 fw-medium" href="#features">Преимущества</a>
+                <a class="nav-link mx-3 fw-medium" href="contacts.html">Контакты</a>
+                <div class="vr mx-3 d-none d-lg-block"></div>
+                <a class="nav-link mx-3 fw-medium" href="login.html">Войти</a>
+                <a class="btn btn-gradient btn-lg fw-medium ms-3 px-4" href="register.html">
+                    Попробовать бесплатно
+                </a>
+            </div>
+        </div>
+    </nav>
+    <section class="hero-section py-5 mt-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4 gradient-text">Заговори на иностранном языке с первого урока</h1>
+                    <p class="lead mb-4 fs-5 text-muted">Живое общение с носителями языка.</p>
+                    
+                    <div class="d-flex flex-column flex-sm-row gap-3 mb-4">
+                        <a href="register.html" class="btn btn-gradient btn-lg fw-medium px-5 py-3">
+                            <i class="fas fa-play-circle me-2"></i>Начать бесплатно
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 text-center mt-5 mt-lg-0">
+                    <div class="hero-slider">
+                        <div class="slider-container">
+                            <div class="slides-wrapper">
+                                <div class="slide active">
+                                    <img src="img/1.jpg" >
+                                </div>
+                                <div class="slide">
+                                    <img src="img/2.jpg">
+                                </div>
+                                <div class="slide">
+                                    <img src="img/3.jpg">
+                                </div>
+                            </div>
+                            
+                            <div class="slider-nav">
+                                <button class="slider-prev">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button class="slider-next">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="slider-indicators">
+                                <button class="indicator active"></button>
+                                <button class="indicator"></button>
+                                <button class="indicator"></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light-subtle">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-md-3">
+                    <div class="h2 fw-bold text-accent mb-2">250+</div>
+                    <div class="text-muted">Профессиональных репетиторов</div>
+                </div>
+                <div class="col-md-3">
+                    <div class="h2 fw-bold text-accent mb-2">100K+</div>
+                    <div class="text-muted">Проведенных уроков</div>
+                </div>
+                <div class="col-md-3">
+                    <div class="h2 fw-bold text-accent mb-2">98%</div>
+                    <div class="text-muted">Довольных студентов</div>
+                </div>
+                <div class="col-md-3">
+                    <div class="h2 fw-bold text-accent mb-2">24/7</div>
+                    <div class="text-muted">Доступность уроков</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-3">Популярные курсы</h2>
+                <p class="text-muted lead">Начните обучение с самых востребованных программ</p>
+            </div>
+            
+            <div class="row g-4" id="featuredCourses"></div>
+            
+            <div class="text-center mt-5">
+                <a href="courses.html" class="btn btn-outline-accent btn-lg px-5">
+                    <i class="fas fa-book me-2"></i>Смотреть все курсы
+                </a>
+            </div>
+        </div>
+    </section>
+    <section id="languages" class="py-5 bg-light-subtle">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold mb-3">Изучайте популярные языки</h2>
+            <p class="text-muted lead">Выберите язык и начните обучение с профессиональными репетиторами</p>
+        </div>
+        
+            <div class="row g-4">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="language-card card border-0 shadow-sm h-100 hover-lift">
+                                <div class="card-body text-center p-4">
+                                    <div class="language-flag mx-auto mb-4" style="width: 80px; height: 60px;">
+                                        <img src="img/британ.jpg" alt="Английский флаг" class="img-fluid rounded-2 shadow-sm" 
+                                            style="width: 100%; height: 100%; object-fit: cover;">
+                                    </div>
+                        <h4 class="fw-bold mb-3">Английский</h4>
+                        <p class="text-muted mb-4">Самый популярный язык в мире. Идеален для карьеры, путешествий и международного общения.</p>
+                        <button class="btn btn-accent w-100" onclick="selectLanguage('Английский')">
+                            <i class="fas fa-play me-2"></i>Начать изучение
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6">
+                <div class="language-card card border-0 shadow-sm h-100 hover-lift">
+                    <div class="card-body text-center p-4">
+                        <div class="language-flag mx-auto mb-4" style="width: 80px; height: 60px;">
+                            <img src="img/испан.jpg" alt="Испанский флаг" class="img-fluid rounded-2 shadow-sm" 
+                                 style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <h4 class="fw-bold mb-3">Испанский</h4>
+                        <p class="text-muted mb-4">Второй по популярности язык. Откройте для себя культуру Испании и Латинской Америки.</p>
+                        <button class="btn btn-accent w-100" onclick="selectLanguage('Испанский')">
+                            <i class="fas fa-play me-2"></i>Начать изучение
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6">
+                <div class="language-card card border-0 shadow-sm h-100 hover-lift">
+                    <div class="card-body text-center p-4">
+                        <div class="language-flag mx-auto mb-4" style="width: 80px; height: 60px;">
+                            <img src="img/франц.jpg" alt="Французский флаг" class="img-fluid rounded-2 shadow-sm" 
+                                 style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <h4 class="fw-bold mb-3">Французский</h4>
+                        <p class="text-muted mb-4">Язык любви и дипломатии. Погрузитесь в изысканную культуру Франции и франкоязычных стран.</p>
+                        <button class="btn btn-accent w-100" onclick="selectLanguage('Французский')">
+                            <i class="fas fa-play me-2"></i>Начать изучение
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-5">
+            <a href="courses.html" class="btn btn-outline-accent btn-lg px-5">
+                <i class="fas fa-globe me-2"></i>Смотреть все языки
+            </a>
+        </div>
+    </div>
+</section>
+    <section id="how-it-works" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold mb-3">Начните говорить за 3 простых шага</h2>
+                <p class="text-muted lead">Без сложных настроек и долгой подготовки</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="step-card text-center p-4 rounded-4 h-100">
+                        <div class="step-icon bg-accent text-white rounded-3 mx-auto mb-4">
+                            <i class="fas fa-user-plus fa-2x"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Бесплатная регистрация</h5>
+                        <p class="text-muted">Создайте аккаунт за 2 минуты и получите бесплатный вводный урок с любым репетитором</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="step-card text-center p-4 rounded-4 h-100">
+                        <div class="step-icon bg-accent text-white rounded-3 mx-auto mb-4">
+                            <i class="fas fa-calendar-check fa-2x"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Выберите время</h5>
+                        <p class="text-muted">Подберите удобное время в расписании репетитора и забронируйте урок в один клик</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="step-card text-center p-4 rounded-4 h-100">
+                        <div class="step-icon bg-accent text-white rounded-3 mx-auto mb-4">
+                            <i class="fas fa-video fa-2x"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Начните урок</h5>
+                        <p class="text-muted">Присоединяйтесь к видеоуроку через браузер - не нужно устанавливать приложения</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="features" class="py-5 bg-accent text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Почему выбирают LinguaFlow?</h2>
+                    
+                    <div class="feature-highlight d-flex align-items-start mb-4">
+                        <div class="feature-badge bg-white text-accent rounded-2 p-2 me-4 flex-shrink-0">
+                            <i class="fas fa-bolt fa-lg"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold">Мгновенный старт</h5>
+                            <p class="mb-0 opacity-75">Начните первый урок уже через 5 минут после регистрации</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-highlight d-flex align-items-start mb-4">
+                        <div class="feature-badge bg-white text-accent rounded-2 p-2 me-4 flex-shrink-0">
+                            <i class="fas fa-globe fa-lg"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold">Носители со всего мира</h5>
+                            <p class="mb-0 opacity-75">Преподаватели из США, Великобритании, Канады, Австралии и других стран</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-highlight d-flex align-items-start mb-4">
+                        <div class="feature-badge bg-white text-accent rounded-2 p-2 me-4 flex-shrink-0">
+                            <i class="fas fa-chart-line fa-lg"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold">Отслеживание прогресса</h5>
+                            <p class="mb-0 opacity-75">Персональная статистика и рекомендации для быстрого роста</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 text-center">
+                    <div class="floating-card bg-white text-dark p-4 rounded-4 shadow-lg">
+                        <img src="img/главная стр.jpg" 
+                             alt="Прогресс обучения" class="img-fluid rounded-3 mb-3">
+                        <h6 class="fw-bold">Ваш прогресс через 1 месяц</h6>
+                        <div class="progress mb-2" style="height: 8px;">
+                            <div class="progress-bar bg-accent" style="width: 85%"></div>
+                        </div>
+                        <small class="text-muted">85% студентов отмечают улучшение разговорных навыков</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 bg-gradient-reverse text-white text-center">
+        <div class="container">
+            <h2 class="fw-bold mb-3 display-5">Готовы заговорить на иностранном языке?</h2>
+            <p class="lead mb-4 fs-4">Присоединяйтесь к нам</p>
+            <a href="register.html" class="btn btn-light btn-lg px-5 py-3 fw-medium fs-5">
+                <i class="fas fa-rocket me-2"></i>Начать бесплатно
+            </a>
+            <div class="mt-3">
+                <small>Первый урок бесплатно</small>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3 brand-logo">
+                        <i class="fas fa-comments me-2"></i>LinguaFlow
+                    </h5>
+                    <p class="text-light mb-4">Онлайн-платформа для живого общения с носителями языков. Начните говорить с первого урока.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3 fs-5"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="text-white me-3 fs-5"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="text-white fs-5"><i class="fab fa-vk"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6 mb-4">
+                    <h6 class="fw-bold mb-3">Обучение</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#courses" class="text-light text-decoration-none">Курсы</a></li>
+                        <li class="mb-2"><a href="#languages" class="text-light text-decoration-none">Языки</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-6 mb-4">
+                    <h6 class="fw-bold mb-3">Поддержка</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-light text-decoration-none">Помощь</a></li>
+                        <li class="mb-2"><a href="#" class="text-light text-decoration-none">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-6 mb-4">
+                    <h6 class="fw-bold mb-3">Правовая информация</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-light text-decoration-none">Условия</a></li>
+                        <li class="mb-2"><a href="#" class="text-light text-decoration-none">Конфиденциальность</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top pt-4 text-center">
+                <p class="mb-0 text-light">&copy; 2025 LinguaFlow. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/courses.js"></script>
+    
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        console.log('DOM loaded, initializing home page...');
+        initHomePage();
+        loadFeaturedCourses();
+        console.log('Home page initialized');
+    });
+
+    function loadFeaturedCourses() {
+        const container = document.getElementById('featuredCourses');
+        if (!container) return;
+
+        const featuredCourses = AppData.courses.slice(0, 6);
+        
+        if (featuredCourses.length === 0) {
+            container.innerHTML = '<div class="col-12 text-center"><p class="text-muted">Курсы скоро появятся</p></div>';
+            return;
+        }
+
+        container.innerHTML = featuredCourses.map(course => {
+            return `
+                <div class="col-lg-4 col-md-6">
+                    <div class="card course-card h-100 hover-lift">
+                        <div class="course-image" style="background-image: url('${course.image}'); height: 200px;"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <span class="badge bg-primary">${course.language}</span>
+                                <span class="badge bg-secondary">${getLevelText(course.level)}</span>
+                            </div>
+                            <h5 class="card-title">${course.title}</h5>
+                            <p class="card-text text-muted">${course.description}</p>
+                            
+                            <div class="course-meta mb-3">
+                                <small class="text-muted">
+                                    <i class="fas fa-user-graduate me-1"></i>${course.teacher}
+                                </small>
+                                <br>
+                                <small class="text-muted">
+                                    <i class="fas fa-play-circle me-1"></i>${course.lessons} уроков
+                                </small>
+                            </div>
+
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="rating">
+                                    ${generateStars(course.rating)}
+                                    <span class="ms-1 small">${course.rating}</span>
+                                </div>
+                                <small class="text-muted">${course.students} студентов</small>
+                            </div>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <strong class="text-accent fs-5">
+                                    ${course.price === 0 ? 'Бесплатно' : course.price.toLocaleString() + '₽'}
+                                </strong>
+                                <button class="btn btn-accent btn-sm" onclick="viewCourseDetail(${course.id})">
+                                    ${course.price === 0 ? 'Начать' : 'Подробнее'}
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }).join('');
+    }
+
+    function selectLanguage(language) {
+        sessionStorage.setItem('selectedLanguage', language);
+        window.location.href = 'courses.html';
+    }
+    function viewCourseDetail(courseId) {
+        window.location.href = `course-detail.html?id=${courseId}`;
+    }
+
+    function getLevelText(level) {
+        const levels = {
+            'beginner': 'Начальный',
+            'intermediate': 'Средний', 
+            'advanced': 'Продвинутый'
+        };
+        return levels[level] || level;
+    }
+
+    function generateStars(rating) {
+        const fullStars = Math.floor(rating);
+        const hasHalfStar = rating % 1 !== 0;
+        let stars = '';
+
+        for (let i = 0; i < fullStars; i++) {
+            stars += '<i class="fas fa-star text-warning"></i>';
+        }
+        if (hasHalfStar) {
+            stars += '<i class="fas fa-star-half-alt text-warning"></i>';
+        }
+        for (let i = fullStars + (hasHalfStar ? 1 : 0); i < 5; i++) {
+            stars += '<i class="far fa-star text-warning"></i>';
+        }
+        return stars;
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+    const user = JSON.parse(localStorage.getItem('currentUser'));
+    const loginLink = document.querySelector('a[href="login.html"]');
+    const registerBtn = document.querySelector('a[href="register.html"]');
+    
+    if (user && loginLink && registerBtn) {
+        loginLink.innerHTML = '<i class="fas fa-user me-1"></i>Профиль';
+        loginLink.href = 'profile.html';
+        
+        registerBtn.innerHTML = '<i class="fas fa-book me-2"></i>Мои курсы';
+        registerBtn.href = 'profile.html';
+        registerBtn.classList.remove('btn-gradient');
+        registerBtn.classList.add('btn-outline-light');
+    }
+});
+    </script>
+    
+</body>
+</html>
